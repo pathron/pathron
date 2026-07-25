@@ -9,7 +9,7 @@ My research spans particle physics, cosmology, gravitational waves, Bayesian inf
 - **[TransitionSolver](https://github.com/TransitionSolver/TransitionSolver)** — Cosmological phase transitions: transition analysis, cosmological phase history and gravitational-wave predictions.
 - **[PhaseTracer](https://github.com/PhaseTracer/PhaseTracer)** — Vacuum structure and phase transition analysis in multi-field scalar theories.
 - **[FlexibleSUSY](https://github.com/FlexibleSUSY/FlexibleSUSY)** — Precision spectrum generators for beyond-the-Standard-Model theories.
-- **[GAMBIT](https://github.com/GambitBSM/gambit)** — Global fits of particle physics and dark matter models.
+- **[GAMBIT](https://github.com/GambitBSM/gambit)** — Global fits of beyond the standard model physics.
 - **[BubbleProfiler](https://github.com/bubbleprofiler/bubbleprofiler)** — Numerical calculation of bounce solutions for vacuum decay.
 - **[GM2Calc](https://github.com/GM2Calc/GM2Calc)** — Precision calculations of the anomalous magnetic moment of the muon.
 - **[Next-to-Minimal SoftSUSY](https://github.com/BAllanach/softsusy)** — Spectrum generator for the Next-to-Minimal Supersymmetric Standard Model.
