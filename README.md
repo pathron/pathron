@@ -18,7 +18,7 @@ My research spans particle physics, cosmology, gravitational waves, Bayesian inf
 
 - Cosmological phase transitions
 - Gravitational waves
-- Precison calculations
+- Precision calculations
 - Higgs and electroweak symmetry breaking
 - Global Fitting
 - Bayesian statistics
